@@ -3,6 +3,7 @@ module
 -- Copyright (c) 2026 Alexander Stephen Donahue
 
 public import Solution
+public import PalomarSolution
 
 #print axioms Solution.t1_lemma1_surplus
 #print axioms Solution.t2_lemma1_no_high_branch
@@ -11,6 +12,13 @@ public import Solution
 #print axioms Solution.t5_lemma3_height_gap
 #print axioms Solution.t6_world_record_conversion
 #print axioms Solution.t7_geometry_and_concavity
+#print axioms Behrend4cRecord.Palomar.target_lemma1_surplus
+#print axioms Behrend4cRecord.Palomar.target_lemma1_no_high_branch
+#print axioms Behrend4cRecord.Palomar.target_lemma1_children
+#print axioms Behrend4cRecord.Palomar.target_lemma2_midpoint_carry
+#print axioms Behrend4cRecord.Palomar.target_lemma3_height_gap
+#print axioms Behrend4cRecord.Palomar.target_world_record_conversion
+#print axioms Behrend4cRecord.Palomar.target_geometry_and_concavity
 #print axioms Behrend4cRecord.CarryExclusion.lemma1_case1_sum_zero
 #print axioms Behrend4cRecord.CarryExclusion.lemma1_case2_nonneg
 #print axioms Behrend4cRecord.CertParams.zInvLam_exact

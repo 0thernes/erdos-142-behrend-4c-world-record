@@ -2,17 +2,17 @@
   "challenge_module": "PalomarChallenge",
   "solution_module": "PalomarSolution",
   "theorem_names": [
-    "Behrend4cRecord.Palomar.t1_lemma1_surplus",
-    "Behrend4cRecord.Palomar.t2_lemma1_no_high_branch",
-    "Behrend4cRecord.Palomar.t3_lemma1_children",
-    "Behrend4cRecord.Palomar.t4_lemma2_midpoint_carry",
-    "Behrend4cRecord.Palomar.t5_lemma3_height_gap",
-    "Behrend4cRecord.Palomar.t6_world_record_conversion",
-    "Behrend4cRecord.Palomar.t7_geometry_and_concavity"
+    "Behrend4cRecord.Palomar.target_lemma1_surplus",
+    "Behrend4cRecord.Palomar.target_lemma1_no_high_branch",
+    "Behrend4cRecord.Palomar.target_lemma1_children",
+    "Behrend4cRecord.Palomar.target_lemma2_midpoint_carry",
+    "Behrend4cRecord.Palomar.target_lemma3_height_gap",
+    "Behrend4cRecord.Palomar.target_world_record_conversion",
+    "Behrend4cRecord.Palomar.target_geometry_and_concavity"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound"
-  ],
-  "definition_names": []
+  ]
 }
