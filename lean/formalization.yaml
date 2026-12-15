@@ -45,40 +45,40 @@ status:
   - propext
   - Quot.sound
   main_results:
-  - declaration: Solution.t1_lemma1_surplus
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t1_lemma1_surplus
+    file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Solution.t2_lemma1_no_high_branch
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t2_lemma1_no_high_branch
+    file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Solution.t3_lemma1_children
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t3_lemma1_children
+    file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Solution.t4_lemma2_midpoint_carry
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t4_lemma2_midpoint_carry
+    file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Solution.t5_lemma3_height_gap
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t5_lemma3_height_gap
+    file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Solution.t6_world_record_conversion
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t6_world_record_conversion
+    file: PalomarSolution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms: []
     comparator_config: comparator.json
-  - declaration: Solution.t7_geometry_and_concavity
-    file: Solution.lean
+  - declaration: Behrend4cRecord.Palomar.t7_geometry_and_concavity
+    file: PalomarSolution.lean
     sorry_count: 0
-    axioms: *id001
+    axioms: []
     comparator_config: comparator.json
 automation:
   methods:

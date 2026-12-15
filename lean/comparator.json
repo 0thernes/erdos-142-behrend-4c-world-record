@@ -1,14 +1,14 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
   "theorem_names": [
-    "Solution.t1_lemma1_surplus",
-    "Solution.t2_lemma1_no_high_branch",
-    "Solution.t3_lemma1_children",
-    "Solution.t4_lemma2_midpoint_carry",
-    "Solution.t5_lemma3_height_gap",
-    "Solution.t6_world_record_conversion",
-    "Solution.t7_geometry_and_concavity"
+    "Behrend4cRecord.Palomar.t1_lemma1_surplus",
+    "Behrend4cRecord.Palomar.t2_lemma1_no_high_branch",
+    "Behrend4cRecord.Palomar.t3_lemma1_children",
+    "Behrend4cRecord.Palomar.t4_lemma2_midpoint_carry",
+    "Behrend4cRecord.Palomar.t5_lemma3_height_gap",
+    "Behrend4cRecord.Palomar.t6_world_record_conversion",
+    "Behrend4cRecord.Palomar.t7_geometry_and_concavity"
   ],
   "permitted_axioms": [
     "propext",
