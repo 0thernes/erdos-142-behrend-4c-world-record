@@ -1,5 +1,9 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
 -- Copyright (c) 2026 Alexander Stephen Donahue
+
+@[expose] public section
+
 /-!
 # Carry-Exclusion & Height-Gap Theorems for the One-Row-Memory Behrend 4c Tower
 
@@ -177,3 +181,5 @@ theorem lemma3_height_gap_pos (wX wY wZ : Int)
   omega
 
 end Behrend4cRecord.CarryExclusion
+
+end

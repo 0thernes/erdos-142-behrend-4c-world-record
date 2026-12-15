@@ -1,5 +1,7 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
 -- Copyright (c) 2026 Alexander Stephen Donahue
-import Behrend4cRecord.RatMath
-import Behrend4cRecord.CarryExclusion
-import Behrend4cRecord.CertParams
+
+public import Behrend4cRecord.RatMath
+public import Behrend4cRecord.CarryExclusion
+public import Behrend4cRecord.CertParams

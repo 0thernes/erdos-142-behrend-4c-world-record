@@ -1,5 +1,9 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
 -- Copyright (c) 2026 Alexander Stephen Donahue
+
+@[expose] public section
+
 /-!
 # Exact Zero-Mathlib Rational Arithmetic (`Q`) for Behrend 4c Formalization
 
@@ -181,3 +185,5 @@ theorem reduce_eqv (x : Q) : x.reduce ≈ x := by
 
 end Q
 end Behrend4cRecord
+
+end

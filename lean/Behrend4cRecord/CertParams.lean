@@ -1,6 +1,10 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
 -- Copyright (c) 2026 Alexander Stephen Donahue
-import Behrend4cRecord.RatMath
+
+public import Behrend4cRecord.RatMath
+
+@[expose] public section
 
 /-!
 # Exact Rational Geometry, Concavity, Chord Allowance & 24-Term Taylor Log Certificate
@@ -127,3 +131,5 @@ theorem behrend_4c_world_record_conversion :
   ⟨lt_of_ltB (by decide), lt_of_ltB (by decide)⟩
 
 end Behrend4cRecord.CertParams
+
+end

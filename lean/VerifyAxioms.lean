@@ -1,6 +1,8 @@
+module
 -- SPDX-License-Identifier: Apache-2.0
 -- Copyright (c) 2026 Alexander Stephen Donahue
-import Solution
+
+public import Solution
 
 #print axioms Solution.t1_lemma1_surplus
 #print axioms Solution.t2_lemma1_no_high_branch

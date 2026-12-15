@@ -1,6 +1,6 @@
 name = "behrend_4c_world_record"
 version = "1.0.0"
-defaultTargets = ["Behrend4cRecord", "Solution"]
+defaultTargets = ["Behrend4cRecord", "Solution", "VerifyAxioms"]
 
 [leanOptions]
 autoImplicit = false
@@ -14,3 +14,6 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
+
+[[lean_lib]]
+name = "VerifyAxioms"
