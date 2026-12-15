@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or verify this certificate or Lean 4 formalization, please cite it as below."
+type: software
+title: "Refined Row-State Memory Certification for the Behrend Constant (C_4c < 2.505332615)"
+version: "1.0.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+    email: "0_0@0thernes.art"
+repository-code: "https://github.com/0thernes/erdos-142-behrend-4c-world-record"
+license: "MIT"
+keywords:
+  - "Erdos Problem 142"
+  - "Behrend constant"
+  - "three-term arithmetic progressions"
+  - "additive combinatorics"
+  - "Lean 4"
+  - "formal verification"

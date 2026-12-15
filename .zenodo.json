@@ -1,0 +1,21 @@
+{
+  "title": "Refined Row-State Memory Certification for the Behrend Constant (C_4c < 2.505332615)",
+  "upload_type": "software",
+  "description": "Exact zero-float Python Fraction certificate (lambda = 72564793/125000000 = 0.580518344, C_4c < 2.505332615, C_nat < 2.085826309, n = 49152, 3/3 adversarial negative controls rejected) and constructive zero-Mathlib Lean 4.35.0 formalization (11/11 declarations strictly in [propext, Quot.sound], zero Classical.choice, zero sorry, zero native_decide, leanchecker --fresh Solution EXIT 0) refining Alex Gu's row-state h-memory construction. Unrefereed preprint prepared with AI assistance under human direction; Erdos Problem #142 remains open.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Erdos Problem 142",
+    "Behrend constant",
+    "3-AP-free sets",
+    "additive combinatorics",
+    "Lean 4",
+    "formal verification"
+  ]
+}
