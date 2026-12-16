@@ -3,7 +3,7 @@
 version: v0.4
 project:
   name: 'Refined Row-State Memory Certification for the Behrend Constant (C_4c < 2.505332615)'
-  description: 'Constructive zero-Mathlib Lean 4.35.0 formalization of the discrete carry-exclusion lemmas (Lemmas 1-3), all 17 rational geometry/concavity/chord inequalities, and exact 10-term atanh Taylor logarithm conversion for lambda = 72564793/125000000 = 0.580518344 (C_4c < 2.505332615, C_nat < 2.085826309), refining [Gu2026] (teorth/optimizationproblems PR #840, 2.505333822*). All 11 audited declarations depend strictly on [propext, Quot.sound] with zero Classical.choice, zero sorry, and zero native_decide; paired with an exact zero-float Python Fraction certifier (verify.py --controls, 3/3 tamper rejections) and clean-room Ubuntu CI pass.'
+  description: 'Constructive zero-Mathlib Lean 4.35.0 formalization of the discrete carry-exclusion lemmas (Lemmas 1-3), all 17 rational geometry/concavity/chord inequalities, and exact 10-term atanh Taylor logarithm conversion for lambda = 72564793/125000000 = 0.580518344 (C_4c < 2.505332615, C_nat < 2.085826309), refining [Gu2026] (teorth/optimizationproblems PR #840, 2.505333822*; subsequently sharpened by [Kaw2026b] 2.505332492* in PR #865). All 7 Palomar target proofs in PalomarSolution.lean (checked by comparator against PalomarChallenge.lean placeholder statements) depend strictly on [propext, Quot.sound] with zero Classical.choice, zero sorry in proofs, and zero native_decide; paired with an exact zero-float Python Fraction certifier (verify.py --controls, 3/3 tamper rejections) and clean-room Ubuntu CI pass.'
   authors:
   - Alexander Stephen Donahue
   responsible_maintainers:
@@ -45,40 +45,40 @@ status:
   - propext
   - Quot.sound
   main_results:
-  - declaration: Behrend4cRecord.Palomar.t1_lemma1_surplus
+  - declaration: Behrend4cRecord.Palomar.target_lemma1_surplus
     file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Behrend4cRecord.Palomar.t2_lemma1_no_high_branch
+  - declaration: Behrend4cRecord.Palomar.target_lemma1_no_high_branch
     file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Behrend4cRecord.Palomar.t3_lemma1_children
+  - declaration: Behrend4cRecord.Palomar.target_lemma1_children
     file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Behrend4cRecord.Palomar.t4_lemma2_midpoint_carry
+  - declaration: Behrend4cRecord.Palomar.target_lemma2_midpoint_carry
     file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Behrend4cRecord.Palomar.t5_lemma3_height_gap
+  - declaration: Behrend4cRecord.Palomar.target_lemma3_height_gap
     file: PalomarSolution.lean
     sorry_count: 0
     axioms: *id001
     comparator_config: comparator.json
-  - declaration: Behrend4cRecord.Palomar.t6_world_record_conversion
+  - declaration: Behrend4cRecord.Palomar.target_world_record_conversion
     file: PalomarSolution.lean
     sorry_count: 0
-    axioms: []
+    axioms: *id001
     comparator_config: comparator.json
-  - declaration: Behrend4cRecord.Palomar.t7_geometry_and_concavity
+  - declaration: Behrend4cRecord.Palomar.target_geometry_and_concavity
     file: PalomarSolution.lean
     sorry_count: 0
-    axioms: []
+    axioms: *id001
     comparator_config: comparator.json
 automation:
   methods:
