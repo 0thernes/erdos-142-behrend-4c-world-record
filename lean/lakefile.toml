@@ -1,5 +1,5 @@
 name = "behrend_4c_world_record"
-version = "1.0.0"
+version = "1.0.2"
 defaultTargets = ["Behrend4cRecord", "Solution", "PalomarSolution", "VerifyAxioms"]
 
 [leanOptions]

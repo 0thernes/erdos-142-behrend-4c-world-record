@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use or verify this certificate or Lean 4 formalization, please cite it as below."
 type: software
 title: "Refined Row-State Memory Certification for the Behrend Constant (C_4c < 2.505332615)"
-version: "1.0.0"
-date-released: "2026-12-15"
+version: "1.0.2"
+date-released: "2026-12-20"
 authors:
   - family-names: "Donahue"
     given-names: "Alexander Stephen"
@@ -11,7 +11,7 @@ authors:
     affiliation: "Independent Researcher, Spokane, Washington, USA"
     email: "0_0@0thernes.art"
 repository-code: "https://github.com/0thernes/erdos-142-behrend-4c-world-record"
-license: "MIT"
+license: "Apache-2.0"
 keywords:
   - "Erdos Problem 142"
   - "Behrend constant"

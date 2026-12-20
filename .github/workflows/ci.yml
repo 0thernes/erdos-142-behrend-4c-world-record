@@ -20,7 +20,10 @@ jobs:
           python-version: "3.12"
 
       - name: Run zero-float exact Fraction verifier and 3/3 adversarial negative controls
-        run: python3 -I -B verify.py --controls
+        run: |
+          python3 -I -B verify.py --controls > "$RUNNER_TEMP/observed.txt"
+          diff -u expected-certificate.txt "$RUNNER_TEMP/observed.txt"
+          sha256sum -c CHECKSUMS.sha256
 
       - name: Install elan and pinned Lean 4.35.0 toolchain
         run: |
@@ -31,8 +34,6 @@ jobs:
         working-directory: lean
         run: |
           lake build
-          lake env lean -DwarningAsError=true VerifyAxioms.lean | tee ../ci_axioms.txt
-          grep -q "Solution.t1_lemma1_surplus" ../ci_axioms.txt
-          grep -q "Solution.t7_geometry_and_concavity" ../ci_axioms.txt
-          ! grep -E "sorryAx|Classical.choice|Lean.ofReduceBool|Lean.trustCompiler" ../ci_axioms.txt
+          lake env lean -DwarningAsError=true VerifyAxioms.lean > "$RUNNER_TEMP/actual-axioms.txt"
+          diff -u ../expected-axioms.txt "$RUNNER_TEMP/actual-axioms.txt"
           lake env leanchecker --fresh Solution
